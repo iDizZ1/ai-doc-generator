@@ -3,3 +3,7 @@
 .env.*.local
 *.pem
 .DS_Store
+*.exe
+minio.exe
+backend/cache/docs/*.json
+frontend/test-results/
